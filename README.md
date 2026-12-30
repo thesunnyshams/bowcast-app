@@ -29,8 +29,9 @@ then shows the estimated chance, best hour and direction to face.
 - Seven-day hourly city forecasts with the most promising viewing window.
 - Practical viewing direction based on solar geometry.
 - Optional alerts and anonymous sighting outcomes.
-- An installable progressive web app plus iOS and Android applications in
-  preparation.
+- An installable web app and an
+  [iPhone app](https://apps.apple.com/app/bowcast-rainbow-forecast/id6805224715)
+  (iOS 16.4 or later). An Android app is in preparation.
 
 ## Scientific framing
 
@@ -54,9 +55,9 @@ reports are anonymous and use coarse location data.
 
 ## Project status
 
-Bowcast is in active production preparation. This public repository is the
-project page for discovery, launch updates and feedback. The application source
-is maintained privately.
+The website is live and the iPhone app has been on the App Store since
+September 2026. This public repository is the project page for updates and
+feedback. The application source is maintained privately.
 
 Questions or feedback can be shared through
 [GitHub Issues](https://github.com/thesunnyshams/bowcast-app/issues).
